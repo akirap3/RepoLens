@@ -1,0 +1,47 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Type checkers
+.pyre/
+.pyre_configuration
+.mypy_cache/
+.pyright/
+pyrightconfig.json
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+# Environment and secrets
+.env
+.env.*
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+secrets.json
+secrets.yaml
+secrets.yml
+*.secret
+credentials.json
